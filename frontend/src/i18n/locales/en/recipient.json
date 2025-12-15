@@ -1,0 +1,101 @@
+{
+  "list": {
+    "title": "Recipient Management",
+    "description": "Manage report email recipients.",
+    "createButton": "New Recipient",
+    "deleteSuccess": "Deleted successfully",
+    "deleteConfirm": "Are you sure to delete this recipient?",
+    "filter": {
+      "name": "Name",
+      "namePlaceholder": "Enter recipient name",
+      "status": "Status"
+    },
+    "table": {
+      "name": "Name",
+      "email": "Email",
+      "department": "Department",
+      "phone": "Phone",
+      "status": "Status",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "buttons": {
+      "search": "Search",
+      "reset": "Reset"
+    }
+  },
+  "form": {
+    "createTitle": "New Recipient",
+    "editTitle": "Edit Recipient",
+    "createDescription": "Add a new email recipient for report distribution.",
+    "editDescription": "Modify recipient information.",
+    "createSuccess": "Created successfully",
+    "updateSuccess": "Updated successfully",
+    "loadFailed": "Failed to load recipient",
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "Enter name",
+      "nameRequired": "Please enter name",
+      "email": "Email",
+      "emailPlaceholder": "Enter email address",
+      "emailRequired": "Please enter email address",
+      "emailInvalid": "Please enter a valid email address",
+      "department": "Department",
+      "departmentPlaceholder": "Enter department",
+      "phone": "Phone",
+      "phonePlaceholder": "Enter phone number",
+      "status": "Status"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "group": {
+    "listTitle": "Recipient Group Management",
+    "listDescription": "Manage recipient groups for batch email distribution.",
+    "createButton": "New Group",
+    "deleteSuccess": "Deleted successfully",
+    "deleteConfirm": "Are you sure to delete this group?",
+    "createTitle": "New Recipient Group",
+    "editTitle": "Edit Recipient Group",
+    "createDescription": "Create a recipient group for batch management.",
+    "editDescription": "Modify recipient group configuration.",
+    "createSuccess": "Created successfully",
+    "updateSuccess": "Updated successfully",
+    "loadFailed": "Failed to load group",
+    "filter": {
+      "name": "Name",
+      "namePlaceholder": "Enter group name",
+      "status": "Status",
+      "usage": "Default Usage"
+    },
+    "table": {
+      "name": "Group Name",
+      "usage": "Usage",
+      "memberCount": "Members",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "fields": {
+      "name": "Group Name",
+      "namePlaceholder": "Enter group name",
+      "nameRequired": "Please enter group name",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description",
+      "members": "Members",
+      "selectMembers": "Select members",
+      "defaultUsage": "Default Recipient Type",
+      "defaultUsageTip": "Used to filter options when configuring tasks. To = main recipient, Cc = copy, Both = can be used in either list."
+    },
+    "usage": {
+      "to": "To",
+      "cc": "Cc",
+      "both": "Both"
+    }
+  }
+}

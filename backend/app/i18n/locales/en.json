@@ -1,0 +1,185 @@
+{
+  "common": {
+    "success": "Success",
+    "failed": "Failed",
+    "created": "Created successfully",
+    "updated": "Updated successfully",
+    "deleted": "Deleted successfully",
+    "not_found": "Resource not found",
+    "permission_denied": "Permission denied",
+    "internal_error": "Internal server error",
+    "validation_error": "Request validation failed"
+  },
+  "auth": {
+    "login_success": "Login successful",
+    "logout_success": "Logout successful",
+    "invalid_credentials": "Invalid username or password",
+    "token_expired": "Token has expired",
+    "token_invalid": "Invalid token",
+    "unauthorized": "Unauthorized access",
+    "user_inactive": "User account is inactive"
+  },
+  "database": {
+    "connection_success": "Connection successful",
+    "connection_failed": "Connection failed: {error}",
+    "query_failed": "Query execution failed",
+    "unsupported_type": "Unsupported database type: {db_type}",
+    "mysql_connection_failed": "MySQL connection failed: {error}",
+    "postgresql_connection_failed": "PostgreSQL connection failed: {error}",
+    "oracle_connection_failed": "Oracle connection failed: {error}",
+    "sqlserver_not_supported": "SQL Server support requires aioodbc library",
+    "mysql_query_failed": "MySQL query execution failed: {error}",
+    "postgresql_query_failed": "PostgreSQL query execution failed: {error}",
+    "oracle_query_failed": "Oracle query execution failed: {error}",
+    "test_connection_failed": "Connection test failed: {error}"
+  },
+  "datasource": {
+    "created": "Data source created successfully",
+    "updated": "Data source updated successfully",
+    "deleted": "Data source deleted successfully",
+    "not_found": "Data source not found",
+    "name_exists": "Data source name already exists",
+    "test_connection_success": "Test connection successful",
+    "test_connection_failed": "Test connection failed"
+  },
+  "script": {
+    "created": "SQL script created successfully",
+    "updated": "SQL script updated successfully",
+    "deleted": "SQL script deleted successfully",
+    "not_found": "SQL script not found",
+    "version_not_found": "Script version not found",
+    "name_exists": "Script name already exists",
+    "invalid_sql": "Invalid SQL syntax",
+    "dangerous_sql": "SQL contains prohibited operations: {operations}",
+    "test_results_limited": "Results limited to {limit} rows",
+    "test_success": "Test execution successful",
+    "test_failed": "Test execution failed: {error}",
+    "syntax_error": "SQL syntax error: {error}",
+    "syntax_error_at_line": "SQL syntax error at line {line}: {error}",
+    "invalid_status_for_submit": "Only draft or rejected script versions can be submitted for review",
+    "invalid_status_for_review": "Only pending review script versions can be approved or rejected",
+    "submitted_for_review": "Script version submitted for review",
+    "approved": "Script version approved",
+    "rejected": "Script version rejected"
+  },
+  "task": {
+    "created": "Report task created successfully",
+    "updated": "Report task updated successfully",
+    "deleted": "Report task deleted successfully",
+    "not_found": "Report task not found",
+    "name_exists": "Task name already exists",
+    "invalid_cron": "Invalid cron expression",
+    "executed": "Task executed successfully",
+    "execution_failed": "Task execution failed",
+    "invalid_status_transition": "Invalid task status transition",
+    "script_not_approved": "Cannot approve task: the associated script version is not approved",
+    "not_active_for_execution": "Task must be active to execute",
+    "script_not_approved_for_execution": "Cannot execute: the associated script version is not approved",
+    "submitted_for_approval": "Task submitted for approval",
+    "approved": "Task approved",
+    "rejected": "Task rejected",
+    "not_pending_delete": "Task is not pending deletion",
+    "admin_use_direct_delete": "Admin users should use direct delete endpoint",
+    "execution_already_running": "An execution is already running for this task"
+  },
+  "execution": {
+    "started": "Execution started",
+    "completed": "Execution completed",
+    "failed": "Execution failed",
+    "not_found": "Execution record not found",
+    "log_not_found": "Execution log not found"
+  },
+  "recipient": {
+    "created": "Recipient created successfully",
+    "updated": "Recipient updated successfully",
+    "deleted": "Recipient deleted successfully",
+    "not_found": "Recipient not found",
+    "email_exists": "Email already exists",
+    "invalid_email": "Invalid email format"
+  },
+  "recipient_group": {
+    "created": "Recipient group created successfully",
+    "updated": "Recipient group updated successfully",
+    "deleted": "Recipient group deleted successfully",
+    "not_found": "Recipient group not found",
+    "name_exists": "Group name already exists",
+    "invalid_recipients": "One or more recipient IDs are invalid"
+  },
+  "mail_template": {
+    "created": "Mail template created successfully",
+    "updated": "Mail template updated successfully",
+    "deleted": "Mail template deleted successfully",
+    "not_found": "Mail template not found",
+    "name_exists": "Mail template name already exists"
+  },
+  "mail_sender": {
+    "created": "Mail sender created successfully",
+    "updated": "Mail sender updated successfully",
+    "deleted": "Mail sender deleted successfully",
+    "not_found": "Mail sender not found",
+    "name_exists": "Mail sender name already exists",
+    "email_exists": "Mail sender email already exists",
+    "inactive": "Mail sender is inactive",
+    "test_success": "Test email sent successfully",
+    "test_failed": "Test email failed: {error}"
+  },
+  "email": {
+    "send_success": "Email sent successfully",
+    "send_failed": "Email sending failed: {error}",
+    "template_error": "Email template error",
+    "attachment_error": "Attachment processing error",
+    "attachment_not_found": "Attachment file not found: {file_path}",
+    "smtp_error": "SMTP error: {error}",
+    "attachment_prepare_failed": "Failed to prepare attachment: {error}"
+  },
+  "validation": {
+    "field_required": "{field} is required",
+    "field_invalid": "{field} is invalid",
+    "field_too_long": "{field} exceeds maximum length",
+    "field_too_short": "{field} is below minimum length"
+  },
+  "settings": {
+    "updated": "Settings updated successfully",
+    "smtp_test_success": "SMTP connection test successful",
+    "smtp_test_failed": "SMTP connection test failed: {error}",
+    "sender_not_found": "Mail sender not found",
+    "sender_not_active": "Mail sender is not active",
+    "default_sender_updated": "Default sender updated successfully"
+  },
+  "role": {
+    "operator": "Operator",
+    "reviewer": "Reviewer",
+    "admin": "Administrator",
+    "executor": "Executor"
+  },
+  "review": {
+    "self_review_not_allowed": "Self-review is not allowed. You cannot review items you submitted.",
+    "comment_required_for_reject": "Comment is required when rejecting",
+    "submitted": "Submitted for review",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "user": {
+    "created": "User created successfully",
+    "updated": "User updated successfully",
+    "deleted": "User deleted successfully",
+    "not_found": "User not found",
+    "username_exists": "Username already exists",
+    "email_exists": "Email already exists",
+    "invalid_roles": "One or more invalid roles specified",
+    "cannot_disable_self": "Cannot disable your own account",
+    "cannot_delete_self": "Cannot delete your own account",
+    "cannot_delete_superuser": "Cannot delete superuser account",
+    "cannot_disable_superuser": "Cannot disable superuser account",
+    "password_reset_success": "Password reset successfully",
+    "enabled_success": "User enabled successfully",
+    "disabled_success": "User disabled successfully",
+    "already_enabled": "User is already enabled",
+    "already_disabled": "User is already disabled"
+  },
+  "role": {
+    "not_found": "Role not found",
+    "updated": "Role updated successfully",
+    "menus_updated": "Role menu permissions updated successfully"
+  }
+}

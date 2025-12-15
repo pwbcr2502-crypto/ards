@@ -1,0 +1,124 @@
+{
+  "app": {
+    "title": "ARDS",
+    "fullTitle": "ARDS"
+  },
+  "common": {
+    "search": "Search",
+    "reset": "Reset",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "save": "Save",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "actions": "Actions",
+    "status": "Status",
+    "createTime": "Create Time",
+    "updateTime": "Update Time",
+    "description": "Description",
+    "name": "Name",
+    "type": "Type",
+    "operation": "Operation",
+    "please": "Please",
+    "input": "Input",
+    "select": "Select"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "development": "Development",
+    "datasources": "Data Sources",
+    "scripts": "SQL Scripts",
+    "tasks": "Report Tasks",
+    "taskExecution": "Task Execution",
+    "reviewCenter": "Review Center",
+    "scriptReview": "Script Review",
+    "taskReview": "Task Review",
+    "auditHistory": "Audit History",
+    "executions": "Execution History",
+    "recipients": "Mail Management",
+    "recipientList": "Recipient List",
+    "recipientGroups": "Recipient Groups",
+    "mailSenders": "Mail Senders",
+    "mailTemplates": "Mail Templates",
+    "userManagement": "User Management",
+    "userList": "User List",
+    "roleManagement": "Role Management",
+    "settings": "System Settings"
+  },
+  "header": {
+    "user": "User",
+    "logout": "Logout"
+  },
+  "languages": {
+    "en": "English",
+    "zh": "Chinese"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "draft": "Draft",
+    "pending": "Pending",
+    "pending_review": "Pending Review",
+    "pending_approval": "Pending Approval",
+    "pending_delete": "Pending Delete",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "paused": "Paused",
+    "success": "Success",
+    "failed": "Failed",
+    "disabled": "Disabled",
+    "running": "Running",
+    "cancelled": "Cancelled"
+  },
+  "role": {
+    "operator": "Operator",
+    "reviewer": "Reviewer",
+    "admin": "Administrator",
+    "executor": "Executor"
+  },
+  "placeholder": {
+    "pleaseInput": "Please input {{field}}",
+    "pleaseSelect": "Please select {{field}}"
+  },
+  "message": {
+    "loginExpired": "Login expired, please login again",
+    "noPermission": "No permission to access this resource",
+    "notFound": "Requested resource not found",
+    "serverError": "Server error, please try again later",
+    "requestFailed": "Request failed, please try again later",
+    "networkError": "Network error, please check your connection",
+    "configError": "Request configuration error"
+  },
+  "buttons": {
+    "search": "Search",
+    "reset": "Reset",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "create": "Create",
+    "update": "Update",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "back": "Back",
+    "next": "Next"
+  },
+  "messages": {
+    "loadFailed": "Load failed",
+    "createSuccess": "Created successfully",
+    "updateSuccess": "Updated successfully",
+    "saveFailed": "Save failed"
+  },
+  "validation": {
+    "yes": "Yes",
+    "no": "No"
+  },
+  "pagination": {
+    "total": "Total {{total}} items"
+  },
+  "executionTime": "Execution Time"
+}

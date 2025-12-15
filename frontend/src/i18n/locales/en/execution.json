@@ -1,0 +1,74 @@
+{
+  "list": {
+    "title": "Execution History",
+    "description": "View all report task execution records and status.",
+    "cancelSuccess": "Execution cancelled",
+    "retrySuccess": "Re-execution started",
+    "cancelConfirm": "Are you sure to cancel this execution?",
+    "filter": {
+      "status": "Status",
+      "taskName": "Task Name",
+      "taskNamePlaceholder": "Enter task name",
+      "reportPeriod": "Report Period",
+      "reportPeriodPlaceholder": "Select report period",
+      "targetDepartment": "Target Department",
+      "targetDepartmentPlaceholder": "Select target department"
+    },
+    "table": {
+      "executionId": "Execution ID",
+      "taskName": "Task Name",
+      "status": "Status",
+      "startedAt": "Started At",
+      "completedAt": "Completed At",
+      "duration": "Duration (s)",
+      "rowsAffected": "Rows Affected",
+      "actions": "Actions",
+      "detail": "Detail",
+      "cancel": "Cancel",
+      "retry": "Retry"
+    },
+    "statusOptions": {
+      "pending": "Pending",
+      "running": "Running",
+      "success": "Success",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "buttons": {
+      "search": "Search",
+      "reset": "Reset"
+    }
+  },
+  "detail": {
+    "title": "Execution Details",
+    "description": "View detailed execution information and logs.",
+    "loadFailed": "Failed to load execution details",
+    "notFound": "Execution record not found",
+    "downloadSuccess": "Downloaded successfully",
+    "sections": {
+      "overview": "Execution Overview",
+      "logs": "Execution Logs",
+      "output": "Output File",
+      "info": "Execution Information"
+    },
+    "fields": {
+      "executionId": "Execution ID",
+      "status": "Status",
+      "taskName": "Task Name",
+      "startedAt": "Started At",
+      "completedAt": "Completed At",
+      "duration": "Duration",
+      "seconds": "seconds",
+      "rowsAffected": "Rows Affected",
+      "createdAt": "Created At",
+      "exportFile": "Export File"
+    },
+    "buttons": {
+      "download": "Download Report",
+      "retry": "Retry Execution"
+    },
+    "alerts": {
+      "error": "Execution Error"
+    }
+  }
+}

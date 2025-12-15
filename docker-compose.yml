@@ -1,0 +1,77 @@
+services:
+  # PostgreSQL Database
+  db:
+    image: postgres:15-alpine
+    container_name: ards-db
+    environment:
+      POSTGRES_USER: ards
+      POSTGRES_PASSWORD: ards_password_change_in_production
+      POSTGRES_DB: ards
+    ports:
+      - "5433:5432"  # Use 5433 externally if 5432 is in use
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ards"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis for caching and scheduler job store
+  redis:
+    image: redis:7-alpine
+    container_name: ards-redis
+    ports:
+      - "7379:6379"  # Use 7379 externally to avoid conflict
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ards-backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://ards:ards_password_change_in_production@db:5432/ards
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: change_this_to_a_secure_random_string_in_production
+      ENCRYPTION_KEY: change_this_32_byte_key_in_prod!
+      SMTP_HOST: smtp.example.com
+      SMTP_PORT: 587
+      SMTP_USER: reports@bank.com
+      SMTP_PASSWORD: smtp_password
+      SMTP_FROM_EMAIL: reports@bank.com
+      SMTP_FROM_NAME: ARDS Report System
+    ports:
+      - "8001:8000"  # Use 8001 externally
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+      - report_files:/app/reports
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  # Frontend
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: ards-frontend
+    ports:
+      - "3008:80"  # Use 3008 externally to avoid conflict
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  redis_data:
+  report_files:

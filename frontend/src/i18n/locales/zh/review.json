@@ -1,0 +1,92 @@
+{
+  "title": "审核中心",
+  "scriptReview": {
+    "title": "脚本审核",
+    "description": "审核待处理的脚本版本提交",
+    "noData": "暂无待审核的脚本",
+    "columns": {
+      "scriptName": "脚本名称",
+      "version": "版本",
+      "changeDescription": "变更说明",
+      "submitter": "提交人",
+      "submittedAt": "提交时间"
+    },
+    "actions": {
+      "approve": "批准",
+      "reject": "拒绝",
+      "viewDetails": "查看详情"
+    },
+    "modal": {
+      "approveTitle": "批准脚本版本",
+      "rejectTitle": "拒绝脚本版本",
+      "commentLabel": "审核意见",
+      "commentRequired": "拒绝时必须填写审核意见",
+      "confirmApprove": "确定要批准此脚本版本吗？",
+      "confirmReject": "确定要拒绝此脚本版本吗？请提供拒绝原因。"
+    },
+    "messages": {
+      "approved": "脚本版本批准成功",
+      "rejected": "脚本版本已拒绝"
+    }
+  },
+  "taskReview": {
+    "title": "任务审核",
+    "description": "审核待处理的任务提交",
+    "noData": "暂无待审核的任务",
+    "scriptNotApproved": "无法批准：此任务使用的脚本版本尚未批准",
+    "columns": {
+      "taskName": "任务名称",
+      "scriptName": "脚本",
+      "scheduleType": "调度类型",
+      "submitter": "提交人",
+      "submittedAt": "提交时间"
+    },
+    "actions": {
+      "approve": "批准",
+      "reject": "拒绝",
+      "viewDetails": "查看详情"
+    },
+    "modal": {
+      "approveTitle": "批准任务",
+      "rejectTitle": "拒绝任务",
+      "commentLabel": "审核意见",
+      "commentRequired": "拒绝时必须填写审核意见",
+      "confirmApprove": "确定要批准此任务吗？",
+      "confirmReject": "确定要拒绝此任务吗？请提供拒绝原因。"
+    },
+    "messages": {
+      "approved": "任务批准成功",
+      "rejected": "任务已拒绝"
+    }
+  },
+  "audit": {
+    "title": "审核历史",
+    "description": "查看脚本与任务的审核操作记录",
+    "filter": {
+      "resourceType": "资源类型",
+      "action": "动作",
+      "actor": "操作人"
+    },
+    "table": {
+      "time": "时间",
+      "actor": "操作人",
+      "action": "动作",
+      "resourceType": "资源类型",
+      "resourceId": "资源ID",
+      "comment": "备注",
+      "statusChange": "状态变化"
+    }
+  },
+  "resource": {
+    "script": "脚本版本",
+    "task": "任务"
+  },
+  "action": {
+    "submit": "提交",
+    "approve": "批准",
+    "reject": "拒绝",
+    "modified": "修改",
+    "request_delete": "申请删除",
+    "approve_delete": "批准删除"
+  }
+}

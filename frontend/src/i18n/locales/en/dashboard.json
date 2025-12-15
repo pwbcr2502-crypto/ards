@@ -1,0 +1,21 @@
+{
+  "title": "Dashboard",
+  "description": "System overview and statistics.",
+  "stats": {
+    "datasources": "Data Sources",
+    "scripts": "SQL Scripts",
+    "tasks": "Report Tasks",
+    "successfulExecutions": "Successful Executions"
+  },
+  "recentExecutions": {
+    "title": "Recent Executions",
+    "viewAll": "View All"
+  },
+  "table": {
+    "taskName": "Task Name",
+    "status": "Status",
+    "startedAt": "Started At",
+    "completedAt": "Completed At",
+    "duration": "Duration (s)"
+  }
+}

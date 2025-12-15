@@ -1,0 +1,31 @@
+# =========================================================
+# 项目级 Codex 配置：cc-自助报表服务系统
+# 作用：在本仓库内默认关闭沙盒、永不弹窗
+# =========================================================
+
+[project]
+name = "cc-自助报表服务系统"
+version = "2025-12-11"
+permissions = "danger-full-access"   # 完全读写根目录及子目录
+approval = "never"                   # 任何操作都不再询问
+
+[sandbox]
+network_access = true                # 如需外网访问，设为 true；否则可删
+max_threads = 32                     # 按需调整，默认 32
+max_memory_mb = 4096                 # 按需调整，默认 4 GB
+
+[env]
+# 如果脚本里需要 NODE_ENV、PYTHONPATH 等，可在这里一次性注入
+NODE_ENV = "development"
+PYTHONPATH = ".:backend:scripts"
+
+[ignore]
+# 让 Codex 完全忽略这些目录（不索引、不扫描、不写入）
+paths = [
+  ".git",
+  ".claude",
+  ".playwright-mcp",
+  "node_modules",
+  "__pycache__",
+  "*.log"
+]

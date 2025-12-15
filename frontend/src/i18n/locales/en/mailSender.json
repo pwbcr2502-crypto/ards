@@ -1,0 +1,59 @@
+{
+  "list": {
+    "title": "Mail Sender Management",
+    "description": "Configure sender identities for outbound emails.",
+    "createButton": "New Sender",
+    "deleteConfirm": "Delete this sender?",
+    "deleteSuccess": "Deleted successfully",
+    "test": "Send Test",
+    "testPlaceholder": "Enter test email address",
+    "testSuccess": "Test email sent",
+    "filter": {
+      "name": "Name",
+      "namePlaceholder": "Enter sender name",
+      "status": "Status"
+    },
+    "table": {
+      "name": "Name",
+      "email": "Sender Email",
+      "displayName": "Display Name",
+      "replyTo": "Reply-To",
+      "status": "Status",
+      "default": "Default",
+      "updatedAt": "Updated At",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete"
+    }
+  },
+  "form": {
+    "createTitle": "New Mail Sender",
+    "editTitle": "Edit Mail Sender",
+    "createDescription": "Set up a sender identity bound to an SMTP account.",
+    "editDescription": "Update sender information.",
+    "createSuccess": "Created successfully",
+    "updateSuccess": "Updated successfully",
+    "fields": {
+      "name": "Name",
+      "nameRequired": "Please enter sender name",
+      "email": "Sender Email",
+      "emailRequired": "Please enter sender email",
+      "displayName": "Display Name",
+      "replyTo": "Reply-To",
+      "smtpHost": "SMTP Host",
+      "smtpPort": "SMTP Port",
+      "smtpUser": "SMTP Username",
+      "smtpPassword": "SMTP Password",
+      "smtpPasswordPlaceholder": "Enter SMTP password",
+      "smtpPasswordKeepHint": "Leave blank to keep current password",
+      "useTls": "Use TLS",
+      "isActive": "Active",
+      "isDefault": "Default Sender",
+      "remark": "Remark"
+    },
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel"
+    }
+  }
+}

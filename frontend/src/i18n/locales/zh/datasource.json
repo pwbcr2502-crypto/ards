@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "数据源管理",
+    "description": "维护本系统使用的各类数据库连接，仅支持只读账号。",
+    "createButton": "新建数据源",
+    "deleteSuccess": "删除成功",
+    "deleteConfirm": "确定删除此数据源吗？",
+    "filter": {
+      "name": "名称",
+      "namePlaceholder": "请输入数据源名称",
+      "status": "状态"
+    },
+    "table": {
+      "datasource": "数据源",
+      "connectionStatus": "连接状态",
+      "status": "状态",
+      "createdAt": "创建时间",
+      "actions": "操作",
+      "edit": "编辑",
+      "delete": "删除",
+      "connectionAvailable": "连接可用",
+      "connectionUnavailable": "连接不可用",
+      "notTested": "未测试"
+    },
+    "empty": "还没有配置任何数据源，点击右上角【新建数据源】开始吧。"
+  },
+  "create": {
+    "title": "新建数据源",
+    "description": "配置数据库连接信息，用于执行报表SQL查询。",
+    "createSuccess": "创建成功",
+    "testConnectionSuccess": "连接测试成功",
+    "testConnectionFailed": "连接测试失败",
+    "fillComplete": "请填写完整的连接信息",
+    "sections": {
+      "basic": "基本信息",
+      "connection": "连接信息"
+    },
+    "fields": {
+      "name": "数据源名称",
+      "namePlaceholder": "请输入数据源名称",
+      "nameRequired": "请输入数据源名称",
+      "type": "数据库类型",
+      "typeRequired": "请选择数据库类型",
+      "description": "描述",
+      "descriptionPlaceholder": "请输入描述信息",
+      "host": "主机地址",
+      "hostPlaceholder": "例如: localhost 或 192.168.1.100",
+      "hostRequired": "请输入主机地址",
+      "port": "端口",
+      "portRequired": "请输入端口",
+      "database": "数据库名",
+      "databasePlaceholder": "请输入数据库名",
+      "databaseRequired": "请输入数据库名",
+      "username": "用户名",
+      "usernamePlaceholder": "请输入用户名",
+      "usernameRequired": "请输入用户名",
+      "password": "密码",
+      "passwordPlaceholder": "请输入密码",
+      "passwordRequired": "请输入密码",
+      "status": "状态",
+      "statusActive": "启用",
+      "statusInactive": "未启用"
+    },
+    "buttons": {
+      "cancel": "取消",
+      "testConnection": "测试连接",
+      "save": "保存"
+    }
+  },
+  "edit": {
+    "title": "编辑数据源",
+    "description": "修改数据库连接信息。",
+    "updateSuccess": "更新成功",
+    "loadFailed": "加载数据源失败",
+    "passwordTooltip": "留空则不修改密码",
+    "passwordPlaceholder": "已设置密码，留空不修改"
+  }
+}

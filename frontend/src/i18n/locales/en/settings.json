@@ -1,0 +1,55 @@
+{
+  "smtp": {
+    "title": "Default Email Sender",
+    "description": "Select the default sender for outbound emails. Configure senders in Mail Sender Management.",
+    "currentDefault": "Current Default Sender",
+    "noDefaultSender": "No default sender configured",
+    "noDefaultSenderHint": "Please create a mail sender first, then set it as default.",
+    "selectSender": "Change Default Sender",
+    "selectPlaceholder": "Choose a mail sender",
+    "setAsDefault": "Set as Default",
+    "setSuccess": "Default sender updated successfully",
+    "setFailed": "Failed to update default sender",
+    "loadFailed": "Failed to load sender information",
+    "goToSenders": "Manage Mail Senders",
+    "createSender": "Create New Sender",
+    "editSender": "Edit Sender",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "smtpHost": "SMTP Host",
+      "smtpPort": "SMTP Port",
+      "status": "Status"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "system": {
+    "title": "System Settings",
+    "description": "Configure system parameters and preferences.",
+    "saveSuccess": "Saved successfully",
+    "fields": {
+      "systemName": "System Name",
+      "systemNamePlaceholder": "Enter system name",
+      "systemNameRequired": "Please enter system name",
+      "maxConcurrent": "Max Concurrent Tasks",
+      "maxConcurrentRequired": "Please enter max concurrent tasks",
+      "timeout": "Task Timeout (seconds)",
+      "timeoutRequired": "Please enter task timeout",
+      "retention": "Execution Record Retention Days",
+      "retentionRequired": "Please enter retention days",
+      "emailNotifications": "Enable Email Notifications",
+      "logLevel": "Log Level",
+      "logLevelPlaceholder": "INFO",
+      "timezone": "Timezone",
+      "language": "Language",
+      "maxExecutionTime": "Max Execution Time (seconds)",
+      "retentionDays": "Log Retention Days"
+    },
+    "buttons": {
+      "save": "Save Settings"
+    }
+  }
+}

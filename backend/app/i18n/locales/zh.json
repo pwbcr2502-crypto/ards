@@ -1,0 +1,185 @@
+{
+  "common": {
+    "success": "操作成功",
+    "failed": "操作失败",
+    "created": "创建成功",
+    "updated": "更新成功",
+    "deleted": "删除成功",
+    "not_found": "资源不存在",
+    "permission_denied": "权限不足",
+    "internal_error": "服务器内部错误",
+    "validation_error": "请求参数验证失败"
+  },
+  "auth": {
+    "login_success": "登录成功",
+    "logout_success": "登出成功",
+    "invalid_credentials": "用户名或密码错误",
+    "token_expired": "登录已过期",
+    "token_invalid": "无效的登录凭证",
+    "unauthorized": "未授权访问",
+    "user_inactive": "用户账户已停用"
+  },
+  "database": {
+    "connection_success": "连接成功",
+    "connection_failed": "连接失败: {error}",
+    "query_failed": "查询执行失败",
+    "unsupported_type": "不支持的数据库类型: {db_type}",
+    "mysql_connection_failed": "MySQL连接失败: {error}",
+    "postgresql_connection_failed": "PostgreSQL连接失败: {error}",
+    "oracle_connection_failed": "Oracle连接失败: {error}",
+    "sqlserver_not_supported": "SQL Server支持需要安装aioodbc库",
+    "mysql_query_failed": "MySQL查询执行失败: {error}",
+    "postgresql_query_failed": "PostgreSQL查询执行失败: {error}",
+    "oracle_query_failed": "Oracle查询执行失败: {error}",
+    "test_connection_failed": "连接测试失败: {error}"
+  },
+  "datasource": {
+    "created": "数据源创建成功",
+    "updated": "数据源更新成功",
+    "deleted": "数据源删除成功",
+    "not_found": "数据源不存在",
+    "name_exists": "数据源名称已存在",
+    "test_connection_success": "连接测试成功",
+    "test_connection_failed": "连接测试失败"
+  },
+  "script": {
+    "created": "SQL脚本创建成功",
+    "updated": "SQL脚本更新成功",
+    "deleted": "SQL脚本删除成功",
+    "not_found": "SQL脚本不存在",
+    "version_not_found": "脚本版本不存在",
+    "name_exists": "脚本名称已存在",
+    "invalid_sql": "SQL语法错误",
+    "dangerous_sql": "SQL包含禁止的操作: {operations}",
+    "test_results_limited": "结果已限制为 {limit} 行",
+    "test_success": "测试执行成功",
+    "test_failed": "测试执行失败: {error}",
+    "syntax_error": "SQL语法错误: {error}",
+    "syntax_error_at_line": "第{line}行SQL语法错误: {error}",
+    "invalid_status_for_submit": "只有草稿或已拒绝的脚本版本可以提交审核",
+    "invalid_status_for_review": "只有待审核的脚本版本可以批准或拒绝",
+    "submitted_for_review": "脚本版本已提交审核",
+    "approved": "脚本版本已批准",
+    "rejected": "脚本版本已拒绝"
+  },
+  "task": {
+    "created": "报表任务创建成功",
+    "updated": "报表任务更新成功",
+    "deleted": "报表任务删除成功",
+    "not_found": "报表任务不存在",
+    "name_exists": "任务名称已存在",
+    "invalid_cron": "无效的定时表达式",
+    "executed": "任务执行成功",
+    "execution_failed": "任务执行失败",
+    "invalid_status_transition": "无效的任务状态转换",
+    "script_not_approved": "无法批准任务：关联的脚本版本未通过审核",
+    "not_active_for_execution": "任务必须处于启用状态才能执行",
+    "script_not_approved_for_execution": "无法执行：关联的脚本版本未通过审核",
+    "submitted_for_approval": "任务已提交审批",
+    "approved": "任务已批准",
+    "rejected": "任务已拒绝",
+    "not_pending_delete": "任务不处于待删除状态",
+    "admin_use_direct_delete": "管理员请使用直接删除",
+    "execution_already_running": "该任务已有执行中的实例，请等待完成后再试"
+  },
+  "execution": {
+    "started": "开始执行",
+    "completed": "执行完成",
+    "failed": "执行失败",
+    "not_found": "执行记录不存在",
+    "log_not_found": "执行日志不存在"
+  },
+  "recipient": {
+    "created": "收件人创建成功",
+    "updated": "收件人更新成功",
+    "deleted": "收件人删除成功",
+    "not_found": "收件人不存在",
+    "email_exists": "邮箱已存在",
+    "invalid_email": "邮箱格式无效"
+  },
+  "recipient_group": {
+    "created": "收件人组创建成功",
+    "updated": "收件人组更新成功",
+    "deleted": "收件人组删除成功",
+    "not_found": "收件人组不存在",
+    "name_exists": "组名称已存在",
+    "invalid_recipients": "一个或多个收件人ID无效"
+  },
+  "mail_template": {
+    "created": "邮件模板创建成功",
+    "updated": "邮件模板更新成功",
+    "deleted": "邮件模板删除成功",
+    "not_found": "邮件模板不存在",
+    "name_exists": "邮件模板名称已存在"
+  },
+  "mail_sender": {
+    "created": "发件人创建成功",
+    "updated": "发件人更新成功",
+    "deleted": "发件人删除成功",
+    "not_found": "未找到发件人",
+    "name_exists": "发件人名称已存在",
+    "email_exists": "发件邮箱已存在",
+    "inactive": "发件人未启用",
+    "test_success": "测试邮件发送成功",
+    "test_failed": "测试邮件发送失败: {error}"
+  },
+  "email": {
+    "send_success": "邮件发送成功",
+    "send_failed": "邮件发送失败: {error}",
+    "template_error": "邮件模板错误",
+    "attachment_error": "附件处理错误",
+    "attachment_not_found": "附件文件不存在: {file_path}",
+    "smtp_error": "SMTP错误: {error}",
+    "attachment_prepare_failed": "附件准备失败: {error}"
+  },
+  "validation": {
+    "field_required": "{field}不能为空",
+    "field_invalid": "{field}格式错误",
+    "field_too_long": "{field}超过最大长度",
+    "field_too_short": "{field}低于最小长度"
+  },
+  "settings": {
+    "updated": "设置更新成功",
+    "smtp_test_success": "SMTP连接测试成功",
+    "smtp_test_failed": "SMTP连接测试失败: {error}",
+    "sender_not_found": "发件人不存在",
+    "sender_not_active": "发件人未启用",
+    "default_sender_updated": "默认发件人更新成功"
+  },
+  "role": {
+    "operator": "操作员",
+    "reviewer": "审核员",
+    "admin": "管理员",
+    "executor": "执行员"
+  },
+  "review": {
+    "self_review_not_allowed": "不允许自我审核。您不能审核自己提交的项目。",
+    "comment_required_for_reject": "拒绝时必须填写评论",
+    "submitted": "已提交审核",
+    "approved": "已批准",
+    "rejected": "已拒绝"
+  },
+  "user": {
+    "created": "用户创建成功",
+    "updated": "用户更新成功",
+    "deleted": "用户删除成功",
+    "not_found": "用户不存在",
+    "username_exists": "用户名已存在",
+    "email_exists": "邮箱已存在",
+    "invalid_roles": "指定的角色无效",
+    "cannot_disable_self": "不能禁用自己的账户",
+    "cannot_delete_self": "不能删除自己的账户",
+    "cannot_delete_superuser": "不能删除超级管理员账户",
+    "cannot_disable_superuser": "不能禁用超级管理员账户",
+    "password_reset_success": "密码重置成功",
+    "enabled_success": "用户启用成功",
+    "disabled_success": "用户禁用成功",
+    "already_enabled": "用户已经是启用状态",
+    "already_disabled": "用户已经是禁用状态"
+  },
+  "role": {
+    "not_found": "角色不存在",
+    "updated": "角色更新成功",
+    "menus_updated": "角色菜单权限更新成功"
+  }
+}

@@ -1,0 +1,161 @@
+# ===========================
+# ARDS Project .gitignore
+# ===========================
+
+# -----------------
+# Python
+# -----------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.eggs/
+*.egg-info/
+dist/
+build/
+*.egg
+pip-wheel-metadata/
+
+# -----------------
+# Node.js
+# -----------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+.yarn/
+
+# -----------------
+# Backend
+# -----------------
+backend/.env
+backend/.env.*
+backend/reports/
+backend/logs/
+*.log
+
+# -----------------
+# Frontend
+# -----------------
+frontend/.env
+frontend/.env.*
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# -----------------
+# Environment Files (Sensitive)
+# -----------------
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+*.env
+
+# -----------------
+# IDE & Editors
+# -----------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# -----------------
+# OS Files
+# -----------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------
+# Docker
+# -----------------
+.docker/
+docker-compose.override.yml
+
+# -----------------
+# Testing
+# -----------------
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# -----------------
+# Database
+# -----------------
+*.db
+*.sqlite
+*.sqlite3
+
+# -----------------
+# Temporary Files
+# -----------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# -----------------
+# Project Specific
+# -----------------
+
+# Development task logs (can be deleted before handover)
+tasks/
+
+# Database backup files
+backup/
+*.sql
+*.dump
+
+# Docker image exports (for offline deployment)
+images/
+*.tar
+*.tar.gz
+
+# Generated report files
+reports/
+*.xlsx
+*.csv
+
+# Sensitive documentation screenshots (contain passwords/IPs)
+docs/*.png
+docs/*.jpg
+docs/*.jpeg
+
+# Alembic migration cache
+alembic/__pycache__/
+
+# -----------------
+# Security: Explicitly ignore sensitive files
+# -----------------
+**/credentials*
+**/secrets*
+**/*password*
+**/*secret*
+!**/*.example
+!**/*.template
+!**/CLAUDE.md

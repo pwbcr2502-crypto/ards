@@ -1,0 +1,92 @@
+{
+  "title": "Review Center",
+  "scriptReview": {
+    "title": "Script Review",
+    "description": "Review pending script version submissions",
+    "noData": "No scripts pending review",
+    "columns": {
+      "scriptName": "Script Name",
+      "version": "Version",
+      "changeDescription": "Change Description",
+      "submitter": "Submitter",
+      "submittedAt": "Submitted At"
+    },
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject",
+      "viewDetails": "View Details"
+    },
+    "modal": {
+      "approveTitle": "Approve Script Version",
+      "rejectTitle": "Reject Script Version",
+      "commentLabel": "Review Comment",
+      "commentRequired": "Comment is required for rejection",
+      "confirmApprove": "Are you sure you want to approve this script version?",
+      "confirmReject": "Are you sure you want to reject this script version? Please provide a reason."
+    },
+    "messages": {
+      "approved": "Script version approved successfully",
+      "rejected": "Script version rejected successfully"
+    }
+  },
+  "taskReview": {
+    "title": "Task Review",
+    "description": "Review pending task submissions",
+    "noData": "No tasks pending review",
+    "scriptNotApproved": "Cannot approve: The script version used by this task is not approved yet",
+    "columns": {
+      "taskName": "Task Name",
+      "scriptName": "Script",
+      "scheduleType": "Schedule Type",
+      "submitter": "Submitter",
+      "submittedAt": "Submitted At"
+    },
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject",
+      "viewDetails": "View Details"
+    },
+    "modal": {
+      "approveTitle": "Approve Task",
+      "rejectTitle": "Reject Task",
+      "commentLabel": "Review Comment",
+      "commentRequired": "Comment is required for rejection",
+      "confirmApprove": "Are you sure you want to approve this task?",
+      "confirmReject": "Are you sure you want to reject this task? Please provide a reason."
+    },
+    "messages": {
+      "approved": "Task approved successfully",
+      "rejected": "Task rejected successfully"
+    }
+  },
+  "audit": {
+    "title": "Audit History",
+    "description": "View review actions for scripts and tasks",
+    "filter": {
+      "resourceType": "Resource Type",
+      "action": "Action",
+      "actor": "Actor"
+    },
+    "table": {
+      "time": "Time",
+      "actor": "Actor",
+      "action": "Action",
+      "resourceType": "Resource Type",
+      "resourceId": "Resource ID",
+      "comment": "Comment",
+      "statusChange": "Status Change"
+    }
+  },
+  "resource": {
+    "script": "Script Version",
+    "task": "Task"
+  },
+  "action": {
+    "submit": "Submit",
+    "approve": "Approve",
+    "reject": "Reject",
+    "modified": "Modified",
+    "request_delete": "Request Delete",
+    "approve_delete": "Approve Delete"
+  }
+}

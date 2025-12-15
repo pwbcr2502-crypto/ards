@@ -1,0 +1,59 @@
+{
+  "list": {
+    "title": "邮件模板",
+    "description": "维护可复用的邮件主题和正文，用于报表发送。",
+    "createButton": "新建模板",
+    "deleteConfirm": "确定删除该模板吗？",
+    "deleteSuccess": "删除成功",
+    "filter": {
+      "name": "名称",
+      "namePlaceholder": "请输入模板名称",
+      "status": "状态"
+    },
+    "table": {
+      "name": "名称",
+      "description": "描述",
+      "subject": "主题",
+      "status": "状态",
+      "updatedAt": "更新时间",
+      "actions": "操作",
+      "edit": "编辑",
+      "delete": "删除"
+    },
+    "buttons": {
+      "search": "搜索",
+      "reset": "重置"
+    }
+  },
+  "form": {
+    "createTitle": "新建邮件模板",
+    "editTitle": "编辑邮件模板",
+    "createSuccess": "创建成功",
+    "updateSuccess": "更新成功",
+    "fields": {
+      "name": "模板名称",
+      "namePlaceholder": "请输入模板名称",
+      "nameRequired": "请输入模板名称",
+      "description": "描述",
+      "descriptionPlaceholder": "请输入描述",
+      "subject": "主题模板",
+      "subjectPlaceholder": "请输入邮件主题模板",
+      "subjectRequired": "请输入主题",
+      "body": "正文模板（支持 HTML）",
+      "bodyPlaceholder": "请输入邮件正文模板，支持 HTML",
+      "bodyRequired": "请输入正文",
+      "status": "状态",
+      "attachments": "附件选项",
+      "compressEnabled": "压缩附件（ZIP）",
+      "encryptEnabled": "加密附件",
+      "encryptPassword": "附件密码",
+      "encryptPasswordPlaceholder": "可选，仅加密时生效",
+      "encryptHint": "密码提示",
+      "encryptHintPlaceholder": "可选，展示在邮件正文的提示"
+    },
+    "buttons": {
+      "save": "保存",
+      "cancel": "取消"
+    }
+  }
+}

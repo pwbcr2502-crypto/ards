@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "Data Source Management",
+    "description": "Maintain database connections used by the system. Only read-only accounts are supported.",
+    "createButton": "New Data Source",
+    "deleteSuccess": "Deleted successfully",
+    "deleteConfirm": "Are you sure to delete this data source?",
+    "filter": {
+      "name": "Name",
+      "namePlaceholder": "Enter data source name",
+      "status": "Status"
+    },
+    "table": {
+      "datasource": "Data Source",
+      "connectionStatus": "Connection Status",
+      "status": "Status",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete",
+      "connectionAvailable": "Connection available",
+      "connectionUnavailable": "Connection unavailable",
+      "notTested": "Not tested"
+    },
+    "empty": "No data sources configured yet. Click [New Data Source] in the upper right corner to get started."
+  },
+  "create": {
+    "title": "New Data Source",
+    "description": "Configure database connection information for executing report SQL queries.",
+    "createSuccess": "Created successfully",
+    "testConnectionSuccess": "Connection test successful",
+    "testConnectionFailed": "Connection test failed",
+    "fillComplete": "Please fill in complete connection information",
+    "sections": {
+      "basic": "Basic Information",
+      "connection": "Connection Information"
+    },
+    "fields": {
+      "name": "Data Source Name",
+      "namePlaceholder": "Enter data source name",
+      "nameRequired": "Please enter data source name",
+      "type": "Database Type",
+      "typeRequired": "Please select database type",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description",
+      "host": "Host Address",
+      "hostPlaceholder": "e.g., localhost or 192.168.1.100",
+      "hostRequired": "Please enter host address",
+      "port": "Port",
+      "portRequired": "Please enter port",
+      "database": "Database Name",
+      "databasePlaceholder": "Enter database name",
+      "databaseRequired": "Please enter database name",
+      "username": "Username",
+      "usernamePlaceholder": "Enter username",
+      "usernameRequired": "Please enter username",
+      "password": "Password",
+      "passwordPlaceholder": "Enter password",
+      "passwordRequired": "Please enter password",
+      "status": "Status",
+      "statusActive": "Active",
+      "statusInactive": "Inactive"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "testConnection": "Test Connection",
+      "save": "Save"
+    }
+  },
+  "edit": {
+    "title": "Edit Data Source",
+    "description": "Modify database connection information.",
+    "updateSuccess": "Updated successfully",
+    "loadFailed": "Failed to load data source",
+    "passwordTooltip": "Leave empty to keep current password",
+    "passwordPlaceholder": "Password is set, leave empty to keep unchanged"
+  }
+}

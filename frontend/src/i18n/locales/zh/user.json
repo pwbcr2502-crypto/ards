@@ -1,0 +1,113 @@
+{
+  "list": {
+    "title": "用户管理",
+    "description": "管理系统用户及其角色",
+    "createButton": "创建用户",
+    "loadFailed": "加载用户失败",
+    "deleteSuccess": "用户删除成功",
+    "deleteFailed": "删除用户失败",
+    "enableSuccess": "用户启用成功",
+    "disableSuccess": "用户禁用成功",
+    "statusToggleFailed": "切换用户状态失败",
+    "deleteConfirm": "确定要删除该用户吗?",
+    "filter": {
+      "search": "搜索",
+      "searchPlaceholder": "按用户名或邮箱搜索",
+      "status": "状态",
+      "role": "角色"
+    },
+    "table": {
+      "username": "用户名",
+      "fullName": "姓名",
+      "email": "邮箱",
+      "roles": "角色",
+      "status": "状态",
+      "createdAt": "创建时间",
+      "actions": "操作",
+      "edit": "编辑",
+      "delete": "删除",
+      "resetPassword": "重置密码"
+    }
+  },
+  "form": {
+    "createTitle": "创建用户",
+    "editTitle": "编辑用户",
+    "createDescription": "创建新的系统用户",
+    "editDescription": "编辑用户信息和权限",
+    "loadFailed": "加载用户失败",
+    "loadRolesFailed": "加载角色失败",
+    "createSuccess": "用户创建成功",
+    "updateSuccess": "用户更新成功",
+    "saveFailed": "保存用户失败",
+    "fields": {
+      "username": "用户名",
+      "usernamePlaceholder": "请输入用户名",
+      "usernameRequired": "请输入用户名",
+      "usernameMinLength": "用户名至少3个字符",
+      "usernameMaxLength": "用户名不能超过50个字符",
+      "password": "密码",
+      "passwordPlaceholder": "请输入密码",
+      "passwordRequired": "请输入密码",
+      "passwordMinLength": "密码至少6个字符",
+      "confirmPassword": "确认密码",
+      "confirmPasswordPlaceholder": "请再次输入密码",
+      "confirmPasswordRequired": "请确认密码",
+      "passwordMismatch": "两次输入的密码不一致",
+      "email": "邮箱",
+      "emailPlaceholder": "请输入邮箱地址",
+      "emailInvalid": "请输入有效的邮箱地址",
+      "fullName": "姓名",
+      "fullNamePlaceholder": "请输入姓名",
+      "roles": "角色",
+      "rolesRequired": "请至少选择一个角色",
+      "status": "状态"
+    }
+  },
+  "resetPassword": {
+    "title": "重置密码",
+    "success": "密码重置成功",
+    "failed": "重置密码失败",
+    "fields": {
+      "newPassword": "新密码",
+      "newPasswordPlaceholder": "请输入新密码",
+      "newPasswordRequired": "请输入新密码",
+      "passwordMinLength": "密码至少6个字符",
+      "confirmPassword": "确认密码",
+      "confirmPasswordPlaceholder": "请再次输入密码",
+      "confirmPasswordRequired": "请确认密码",
+      "passwordMismatch": "两次输入的密码不一致"
+    }
+  },
+  "role": {
+    "list": {
+      "title": "角色管理",
+      "description": "管理系统角色和权限",
+      "loadFailed": "加载角色失败",
+      "updateSuccess": "角色更新成功",
+      "updateFailed": "更新角色失败",
+      "table": {
+        "name": "角色名称",
+        "description": "描述",
+        "userCount": "用户数",
+        "menuCount": "菜单数",
+        "updatedAt": "更新时间",
+        "actions": "操作",
+        "editDescription": "编辑描述",
+        "configurePermissions": "配置权限"
+      },
+      "editModal": {
+        "title": "编辑角色描述",
+        "description": "描述",
+        "descriptionPlaceholder": "请输入角色描述",
+        "descriptionRequired": "请输入角色描述"
+      }
+    },
+    "menuPermissions": {
+      "title": "菜单权限",
+      "description": "配置{{roleName}}角色的菜单访问权限",
+      "loadFailed": "加载菜单权限失败",
+      "updateSuccess": "菜单权限更新成功",
+      "updateFailed": "更新菜单权限失败"
+    }
+  }
+}

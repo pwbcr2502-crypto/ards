@@ -1,0 +1,55 @@
+{
+  "smtp": {
+    "title": "默认发件人",
+    "description": "选择发送邮件时使用的默认发件人。在发件人管理中配置SMTP详情。",
+    "currentDefault": "当前默认发件人",
+    "noDefaultSender": "未配置默认发件人",
+    "noDefaultSenderHint": "请先创建一个发件人，然后将其设为默认。",
+    "selectSender": "更换默认发件人",
+    "selectPlaceholder": "请选择发件人",
+    "setAsDefault": "设为默认",
+    "setSuccess": "默认发件人更新成功",
+    "setFailed": "更新默认发件人失败",
+    "loadFailed": "加载发件人信息失败",
+    "goToSenders": "管理发件人",
+    "createSender": "新建发件人",
+    "editSender": "编辑发件人",
+    "fields": {
+      "name": "名称",
+      "email": "邮箱",
+      "smtpHost": "SMTP主机",
+      "smtpPort": "SMTP端口",
+      "status": "状态"
+    },
+    "status": {
+      "active": "启用",
+      "inactive": "停用"
+    }
+  },
+  "system": {
+    "title": "系统设置",
+    "description": "配置系统参数和偏好设置。",
+    "saveSuccess": "保存成功",
+    "fields": {
+      "systemName": "系统名称",
+      "systemNamePlaceholder": "请输入系统名称",
+      "systemNameRequired": "请输入系统名称",
+      "maxConcurrent": "最大并发任务数",
+      "maxConcurrentRequired": "请输入最大并发任务数",
+      "timeout": "任务超时时间(秒)",
+      "timeoutRequired": "请输入任务超时时间",
+      "retention": "执行记录保留天数",
+      "retentionRequired": "请输入保留天数",
+      "emailNotifications": "启用邮件通知",
+      "logLevel": "日志级别",
+      "logLevelPlaceholder": "INFO",
+      "timezone": "时区",
+      "language": "语言",
+      "maxExecutionTime": "最大执行时间(秒)",
+      "retentionDays": "日志保留天数"
+    },
+    "buttons": {
+      "save": "保存设置"
+    }
+  }
+}

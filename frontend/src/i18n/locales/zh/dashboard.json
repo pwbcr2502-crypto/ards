@@ -1,0 +1,21 @@
+{
+  "title": "仪表盘",
+  "description": "系统概览和统计数据。",
+  "stats": {
+    "datasources": "数据源",
+    "scripts": "SQL脚本",
+    "tasks": "报表任务",
+    "successfulExecutions": "成功执行"
+  },
+  "recentExecutions": {
+    "title": "最近执行",
+    "viewAll": "查看全部"
+  },
+  "table": {
+    "taskName": "任务名称",
+    "status": "状态",
+    "startedAt": "开始时间",
+    "completedAt": "完成时间",
+    "duration": "耗时(秒)"
+  }
+}

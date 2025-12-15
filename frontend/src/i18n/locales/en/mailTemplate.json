@@ -1,0 +1,59 @@
+{
+  "list": {
+    "title": "Mail Templates",
+    "description": "Manage reusable email subjects and bodies for report delivery.",
+    "createButton": "New Template",
+    "deleteConfirm": "Are you sure to delete this template?",
+    "deleteSuccess": "Deleted successfully",
+    "filter": {
+      "name": "Name",
+      "namePlaceholder": "Enter template name",
+      "status": "Status"
+    },
+    "table": {
+      "name": "Name",
+      "description": "Description",
+      "subject": "Subject",
+      "status": "Status",
+      "updatedAt": "Updated At",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "buttons": {
+      "search": "Search",
+      "reset": "Reset"
+    }
+  },
+  "form": {
+    "createTitle": "New Mail Template",
+    "editTitle": "Edit Mail Template",
+    "createSuccess": "Created successfully",
+    "updateSuccess": "Updated successfully",
+    "fields": {
+      "name": "Template Name",
+      "namePlaceholder": "Enter template name",
+      "nameRequired": "Please enter template name",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description",
+      "subject": "Subject Template",
+      "subjectPlaceholder": "Enter email subject template",
+      "subjectRequired": "Please enter subject",
+      "body": "Body Template (HTML supported)",
+      "bodyPlaceholder": "Enter email body template (supports HTML)",
+      "bodyRequired": "Please enter body",
+      "status": "Status",
+      "attachments": "Attachment Options",
+      "compressEnabled": "Compress attachment (ZIP)",
+      "encryptEnabled": "Encrypt attachment",
+      "encryptPassword": "Attachment password",
+      "encryptPasswordPlaceholder": "Optional, used when encryption is enabled",
+      "encryptHint": "Password hint",
+      "encryptHintPlaceholder": "Optional hint to show in email body"
+    },
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel"
+    }
+  }
+}
